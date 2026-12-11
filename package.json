@@ -1,9 +1,9 @@
 {
-  "name": "9-kunst-lot",
+  "name": "kunst-lotta-becker",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://juliasmitjes.github.io/9-kunst-lot",
+  "homepage": "https://juliasmitjes.github.io/kunst-lotta-becker",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

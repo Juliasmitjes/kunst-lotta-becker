@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-   base: '/9-kunst-lot/',
+   base: '/kunst-lotta-becker/',
   plugins: [react(), tailwindcss()],
 })
